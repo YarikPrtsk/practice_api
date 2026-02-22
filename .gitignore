@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# JetBrains Rider / IntelliJ
+.idea/
+
+# System
+Thumbs.db
